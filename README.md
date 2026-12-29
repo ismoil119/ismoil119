@@ -10,6 +10,14 @@
 
 <br/>
 
+<!-- ПИТОМЕЦ В ПРОФИЛЕ -->
+<div align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3h1am82YmdtbmYzdXp2MTh2Znh0M2Jib2h5Y3JjOHJ6M3pxY2JzMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/duR69j6k7tPZ2C64nL/giphy.gif" width="120" alt="Pixel Pet Cat" />
+  <p>🐱 <i>Мой питомец охраняет этот репозиторий, пока я пишу код</i></p>
+</div>
+
+<br/>
+
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py,cpp,java,js,ts,nextjs,html,css,vscode,git,linux,blender" />
 </div>
@@ -35,6 +43,7 @@
 
 <br/>
 
+<!-- ЗМЕЙКА НА КОММИТАХ -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ismoil119/ismoil119/output/github-contribution-grid-snake-dark.svg" />
